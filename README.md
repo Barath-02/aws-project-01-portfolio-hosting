@@ -46,13 +46,41 @@ This project demonstrates how to host a static portfolio website using Amazon S3
 
 ## 🏗️ Architecture
 
-(To be added)
+The following diagram illustrates the architecture of the portfolio website hosted on Amazon S3 using Static Website Hosting.
+
+![Portfolio Website Hosting Architecture](Architecture/architecture.png)
 
 ---
 
 ## 📷 Screenshots
 
-(To be added)
+### Amazon S3 Service
+
+![Amazon S3 Service](Screenshots/01-S3-Service.png)
+
+---
+
+### Bucket Objects
+
+![Bucket Objects](Screenshots/02-Bucket-Objects.png)
+
+---
+
+### Static Website Hosting
+
+![Static Website Hosting](Screenshots/03-Static-Website-Hosting.png)
+
+---
+
+### Bucket Policy
+
+![Bucket Policy](Screenshots/04-Bucket-Policy.png)
+
+---
+
+### Live Website
+
+![Live Website](Screenshots/05-Live-Website.png)
 
 ---
 
@@ -79,23 +107,21 @@ aws-project-01-portfolio-hosting
 └── Lessons-Learned.md
 ```
 
----
-
 ## 📖 Deployment Guide
 
-See `Deployment-Guide.md`
+See [Deployment-Guide.md](Deployment-Guide.md)
 
 ---
 
 ## 💰 Cost Analysis
 
-See `Cost-Analysis.md`
+See [Cost-Analysis.md](Cost-Analysis.md)
 
 ---
 
 ## 📚 Lessons Learned
 
-See `Lessons-Learned.md`    
+See [Lessons-Learned.md](Lessons-Learned.md)
 
 ---
 
